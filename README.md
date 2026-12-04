@@ -47,7 +47,7 @@ International Conference on Information Networking, 2026
 - Status: Under Examination
 - Applicant: Kangnam University Industry-Academic Cooperation Foundation
 
-Double-Clickjacking 공격 방어 기술에 관한 특허 출원으로, 아이디어 도출, 방어 알고리즘 설계, 시스템 구현 및 출원 관련 기술 문서 작성에 참여했습니다.
+Double-Clickjacking 공격 방어 기술에 관한 특허 출원으로, 아이디어 도출, 방어 알고리즘 설계, 시스템 구현 및 출원 관련 기술 문서를 작성하였습니다.
 
 ---
 
