@@ -202,8 +202,3 @@ International Conference on Information Networking (ICOIN 2027)
 - Authentication & Authorization
 - Cryptographic Data Protection
 
-<div align="center">
-
-**Analyze the threat. Design the defense. Build secure systems.**
-
-</div>
