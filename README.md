@@ -189,7 +189,7 @@ International Conference on Information Networking (ICOIN 2027)
 
 | Category | Details |
 | :--- | :--- |
-| **Education** | 강남대학교 소프트웨어공학 전공 · 졸업 |
+| **Education** | 강남대학교 소프트웨어전공 · 졸업 |
 | **Certification** | 정보처리기사 (Engineer Information Processing) |
 
 ---
